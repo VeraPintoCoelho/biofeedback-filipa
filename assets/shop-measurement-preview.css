@@ -1,0 +1,15 @@
+
+#shop-measurement-consent[hidden],#shop-measurement-close[hidden]{display:none!important}
+#shop-measurement-consent{position:fixed;left:16px;bottom:16px;z-index:10000;width:min(460px,calc(100vw - 32px));box-sizing:border-box;padding:20px;background:#fff;color:#244641;border:1px solid #d5e0dc;border-radius:16px;box-shadow:0 12px 40px #173a3030;font:inherit;max-height:calc(100dvh - 32px);overflow:auto}
+#shop-measurement-consent h2{font-size:17px;margin:0 0 8px;line-height:1.35;color:#244641}
+#shop-measurement-consent p{font-size:12px;line-height:1.6;margin:0 0 12px;color:#304c42}
+#shop-measurement-consent a{color:inherit;text-decoration:underline}
+.shop-measurement-actions{display:flex;flex-wrap:wrap;gap:8px}
+.shop-measurement-actions button{flex:1;min-width:125px;background:#244641;color:white;border:1px solid #244641;border-radius:8px;padding:10px;font:inherit;font-size:12px;font-weight:650;cursor:pointer}
+#shop-measurement-close{border:0;background:transparent;color:#244641;text-decoration:underline;font:inherit;font-size:12px;margin-top:8px;cursor:pointer}
+#shop-measurement-preferences{background:none;border:0;padding:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}
+#shop-measurement-consent :focus-visible,#shop-measurement-preferences:focus-visible{outline:2px solid #008893;outline-offset:3px}
+
+#shop-test-banner{position:relative;z-index:10001;background:#fff2cd;color:#352a09;padding:10px 16px;text-align:center;font:600 13px/1.5 system-ui,sans-serif}
+#shop-test-banner label{display:inline-flex;align-items:center;gap:6px;margin-left:12px}
+#shop-test-banner p{margin:0}
