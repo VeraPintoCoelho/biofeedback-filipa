@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{document.getElementById('shop-measurement-preferences')?.addEventListener('click',()=>{if(window.Cookiebot?.renew)window.Cookiebot.renew();else window.alert('As preferências de cookies estão temporariamente indisponíveis.');});});

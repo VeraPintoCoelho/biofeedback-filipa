@@ -1,3 +1,3 @@
-# PREVIEW APENAS — teste Google Ads
+# APENAS TESTE COOKIEBOT — NÃO FUNDIR COM MAIN
 
-Não publicar em main. Este ramo tem formulários simulados e contactos bloqueados, banner de teste e noindex. Não efetua pedidos reais. Usar dados fictícios e não abrir a página a clientes. Não fundir o ramo na produção.
+Formulários simulados, contactos bloqueados, noindex.Usar dados fictícios. Não publicar em produção. Cookiebot necessita de alias do domínio de teste. A política é uma proposta.

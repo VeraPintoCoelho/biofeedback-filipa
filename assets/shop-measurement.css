@@ -1,0 +1,4 @@
+#shop-measurement-preferences{background:none;border:0;padding:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer} #shop-measurement-preferences:focus-visible{outline:2px solid #008893;outline-offset:3px}
+#shop-test-banner{position:relative;z-index:10001;background:#fff2cd;color:#352a09;padding:10px 16px;text-align:center;font:600 13px/1.5 system-ui,sans-serif}
+#shop-test-banner label{display:inline-flex;align-items:center;gap:6px;margin-left:12px}
+#shop-test-banner p{margin:0}
